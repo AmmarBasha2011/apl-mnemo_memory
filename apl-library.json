@@ -1,0 +1,20 @@
+{
+  "name": "mnemo_memory",
+  "package": "mnemo-memory",
+  "version": "1.0.0",
+  "title": "مكتبة mnemo_memory للغة APL",
+  "description": "مكتبة mnemo للغة APL. كلمات عربية للغة APL تلف حزمة mnemo.",
+  "entry": "mnemo_memory_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mnemo-memory"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mnemo_memory"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mnemo_memory"
+}
